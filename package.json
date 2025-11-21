@@ -1,0 +1,22 @@
+{
+  "name": "carsql",
+  "version": "1.0.0",
+  "description": "using sql to display data",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Qwuenzy/carSQL.git"
+  },
+  "author": "qwuen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Qwuenzy/carSQL/issues"
+  },
+  "homepage": "https://github.com/Qwuenzy/carSQL#readme",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.14"
+  }
+}
